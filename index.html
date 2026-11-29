@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>profile-card</title>
+
+    <!-- CSS connection -->
+    <link rel="stylesheet" href="./style.css">
+
+    <!-- JavaScript connection -->
+    <script src="./script.js" defer></script>
+
+</head>
+
+<body>
+
+    <!-- Background Decoration -->
+    <div class="background-title">
+        <h2><br></h2>
+        <span></span>
+    </div>
+
+
+    <!-- Main Container -->
+    <main class="container">
+
+        <!-- Theme Buttons -->
+        <div class="theme-buttons">
+
+            <button class="theme-btn"
+                    type="button"
+                    onclick="setLight()">
+
+                ☀️ Light
+
+            </button>
+
+            <button class="theme-btn"
+                    type="button"
+                    onclick="setDark()">
+
+                🌙 Dark
+
+            </button>
+
+        </div>
+
+
+        <!-- Profile Card -->
+        <section class="profile-card">
+
+
+            <!-- Profile Picture -->
+            <div class="profile-image">
+
+                <!-- Dark Mode Image -->
+                <img
+                    src="deku - Copy.jpg"
+                    alt="Kira Dark Mode"
+                    class="dark-image"
+                >
+
+                <!-- Light Mode Image -->
+                <img
+                    src="midoria - Copy.jpg"
+                    alt="Kira Light Mode"
+                    class="light-image"
+                >
+
+            </div>
+
+
+            <!-- Profile Information -->
+            <div class="profile-info">
+
+                <h1>Raunak Mishra</h1>
+
+                <div class="red-line"></div>
+
+                <p>
+                    IT Student
+                    <br>
+                   love to discover and learn new things about world
+                </p>
+
+                <h3>
+                 
+                    
+                </h3>
+
+
+                <!-- Contact Button -->
+                <button
+                    class="contact-button"
+                    type="button"
+                    onclick="showMessage('Contact')">
+
+                    <span>✉</span>
+                    Get in touch
+
+                </button>
+
+            </div>
+
+
+            <!-- Social Media Buttons -->
+            <div class="social-links">
+
+                <!-- Instagram -->
+                <button
+                    class="social-icon"
+                    type="button"
+                    aria-label="Instagram"
+                    onclick="showMessage('Instagram')">
+
+                    <span class="instagram-logo">◎</span>
+
+                </button>
+
+
+                <!-- X / Twitter -->
+                <button
+                    class="social-icon"
+                    type="button"
+                    aria-label="X"
+                    onclick="showMessage('X')">
+
+                    <span class="x-logo">𝕏</span>
+
+                </button>
+
+
+                <!-- Email -->
+                <button
+                    class="social-icon"
+                    type="button"
+                    aria-label="Email"
+                    onclick="showMessage('Email')">
+
+                    <span>✉</span>
+
+                </button>
+
+
+                <!-- Website -->
+                <button
+                    class="social-icon"
+                    type="button"
+                    aria-label="Website"
+                    onclick="showMessage('Website')">
+
+                    <span>🌐</span>
+
+                </button>
+
+            </div>
+
+
+            <!-- Button Click Message -->
+            <p id="button-message" aria-live="polite"></p>
+
+
+        </section>
+
+    </main>
+
+</body>
+</html>
